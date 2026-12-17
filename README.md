@@ -1,4 +1,4 @@
-# Control de vencimiento
+﻿# Control de vencimiento
 
 Aplicación web para llevar el control de los alimentos del hogar: registra qué compras, cuándo ingresó, cuándo vence, y recibe alertas de lo que está por vencer. Cada persona de la familia crea su propia cuenta y administra sus propios alimentos.
 
@@ -39,8 +39,8 @@ npm run dev
 1. Crea un repositorio en GitHub y sube todos los archivos de esta carpeta (el archivo `.env` NO se sube; ya está en `.gitignore`).
 2. En [vercel.com](https://vercel.com) elige **Add New → Project** e importa el repositorio. Vercel detecta Vite automáticamente.
 3. En **Environment Variables** agrega:
-   - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_ANON_KEY`
+   - `SUPABASE_URL`
+   - `SUPABASE_ANON_KEY`
 4. Presiona **Deploy**. Cada cambio que subas a GitHub se despliega solo.
 
 > La clave `anon` es pública por diseño; la protección de los datos la dan las políticas de seguridad (RLS) del esquema SQL. Nunca pongas la clave `service_role` en este proyecto.
