@@ -1,4 +1,4 @@
-import { useState } from 'react'
+﻿import { useState } from 'react'
 import { supabase } from '../lib/supabase'
 import Logo from './Logo'
 
@@ -60,7 +60,7 @@ export default function Auth() {
           {mode === 'signup' && (
             <label className="field">
               <span>Nombre</span>
-              <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Heather" autoComplete="name" />
+              <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Nombre" autoComplete="name" />
             </label>
           )}
           <label className="field">
