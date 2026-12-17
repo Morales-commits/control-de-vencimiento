@@ -43,7 +43,7 @@ export default function Auth() {
     <main className="auth">
       <section className="auth-hero">
         <Logo light />
-        <h1>Que nada se eche a perder en tu cocina.</h1>
+        <h1>Que nada se eche a perder en tu cocina v.1.0.</h1>
         <p>Registra lo que compras, anota cuándo vence y recibe aviso antes de que sea tarde. Cada persona de la familia tiene su propia cuenta.</p>
         <ul className="auth-points">
           <li><span className="dot fresh" /> Alimentos en buen estado</li>
